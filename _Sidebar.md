@@ -1,0 +1,1 @@
+* [ss](http://baidu.com)
